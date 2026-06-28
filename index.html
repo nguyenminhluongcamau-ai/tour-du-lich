@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VietExplore – Tour Du Lịch Việt Nam</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-theme="light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-compass me-2"></i>VietExplore
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Trang Chủ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Giới Thiệu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tours">Tour</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Liên Hệ</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="pages/gallery.html">Thư Viện</a>
+          </li>
+          <li class="nav-item ms-2">
+            <button class="btn btn-sm btn-outline-theme" id="themeToggle" title="Đổi giao diện">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section d-flex align-items-center" id="hero">
+    <div class="hero-overlay"></div>
+    <!-- Bootstrap Carousel behind hero -->
+    <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1528127269322-539801943592?w=1600&q=80')"></div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1600&q=80')"></div>
+        </div>
+        <div class="carousel-item">
+          <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=1600&q=80')"></div>
+        </div>
+      </div>
+    </div>
+    <div class="container text-center hero-content position-relative z-2">
+      <span class="hero-eyebrow">✈ Khám phá Việt Nam cùng chúng tôi</span>
+      <h1 class="hero-title">Mỗi chuyến đi<br/>là một câu chuyện mới</h1>
+      <p class="hero-sub">Tour trọn gói uy tín · Hướng dẫn viên chuyên nghiệp · Giá tốt nhất</p>
+      <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+        <a href="#tours" class="btn btn-hero-primary">Xem Tour Ngay <i class="bi bi-arrow-right ms-1"></i></a>
+        <a href="#contact" class="btn btn-hero-outline">Liên Hệ Tư Vấn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section-gap" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+               alt="Phong cảnh Việt Nam" class="about-img rounded-4 w-100 shadow-lg" />
+        </div>
+        <div class="col-lg-6">
+          <span class="section-label">Về Chúng Tôi</span>
+          <h2 class="section-title">Hơn 10 năm đưa bạn đến<br/>những điểm đến trong mơ</h2>
+          <p class="section-body">
+            VietExplore được thành lập năm 2014 với sứ mệnh mang đến những hành trình trọn vẹn 
+            khắp dải đất Việt Nam — từ vịnh Hạ Long hùng vĩ đến đồng bằng Cửu Long bình yên, 
+            từ phố cổ Hội An thơ mộng đến Tây Nguyên đại ngàn.
+          </p>
+          <div class="row g-3 mt-2">
+            <div class="col-4 text-center">
+              <div class="stat-box">
+                <div class="stat-num">500+</div>
+                <div class="stat-label">Tour đã thực hiện</div>
+              </div>
+            </div>
+            <div class="col-4 text-center">
+              <div class="stat-box">
+                <div class="stat-num">12K+</div>
+                <div class="stat-label">Khách hàng tin tưởng</div>
+              </div>
+            </div>
+            <div class="col-4 text-center">
+              <div class="stat-box">
+                <div class="stat-num">98%</div>
+                <div class="stat-label">Hài lòng</div>
+              </div>
+            </div>
+          </div>
+          <ul class="about-features mt-4">
+            <li><i class="bi bi-check-circle-fill me-2"></i>Hướng dẫn viên được cấp phép quốc gia</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Bảo hiểm du lịch toàn diện</li>
+            <li><i class="bi bi-check-circle-fill me-2"></i>Hoàn tiền 100% nếu hủy trước 7 ngày</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURS SECTION -->
+  <section class="section-gap bg-section" id="tours">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Điểm Đến Nổi Bật</span>
+        <h2 class="section-title">Các Tour Được Yêu Thích</h2>
+      </div>
+
+      <!-- Search & Filter -->
+      <div class="row g-3 mb-4 align-items-center">
+        <div class="col-md-5">
+          <div class="input-group search-box">
+            <span class="input-group-text"><i class="bi bi-search"></i></span>
+            <input type="text" class="form-control" id="searchInput" placeholder="Tìm kiếm tour..." />
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="filter-tabs d-flex flex-wrap gap-2">
+            <button class="btn filter-btn active" data-filter="all">Tất Cả</button>
+            <button class="btn filter-btn" data-filter="mien-bac">Miền Bắc</button>
+            <button class="btn filter-btn" data-filter="mien-trung">Miền Trung</button>
+            <button class="btn filter-btn" data-filter="mien-nam">Miền Nam</button>
+            <button class="btn filter-btn" data-filter="quoc-te">Quốc Tế</button>
+          </div>
+        </div>
+        <div class="col-md-2 text-end">
+          <span class="text-muted small" id="tourCount"></span>
+        </div>
+      </div>
+
+      <!-- Tour Cards -->
+      <div class="row g-4" id="tourGrid">
+
+        <div class="col-md-6 col-lg-4 tour-card-wrap" data-category="mien-bac" data-name="Hạ Long – Ninh Bình 4N3Đ">
+          <div class="card tour-card h-100">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=600&q=80" class="card-img-top" alt="Hạ Long" />
+              <span class="badge-category">Miền Bắc</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Hạ Long – Ninh Bình 4N3Đ</h5>
+              <p class="card-text">Khám phá kỳ quan thiên nhiên thế giới Vịnh Hạ Long và cố đô Ninh Bình huyền ảo.</p>
+              <div class="tour-meta d-flex gap-3 flex-wrap">
+                <span><i class="bi bi-clock me-1"></i>4 ngày 3 đêm</span>
+                <span><i class="bi bi-people me-1"></i>Tối đa 20 người</span>
+              </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <div class="price-tag">4.990.000 <small>₫/người</small></div>
+              <button class="btn btn-detail" onclick="openModal('Hạ Long – Ninh Bình 4N3Đ','Khám phá kỳ quan thiên nhiên thế giới Vịnh Hạ Long kết hợp cố đô Ninh Bình. Lịch trình bao gồm: du thuyền trên vịnh, hang động Thiên Cung, tràng An, Bích Động.','4.990.000₫','4 ngày 3 đêm','https://images.unsplash.com/photo-1528127269322-539801943592?w=600&q=80')">
+                Xem Chi Tiết
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 tour-card-wrap" data-category="mien-trung" data-name="Hội An – Đà Nẵng 3N2Đ">
+          <div class="card tour-card h-100">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=600&q=80" class="card-img-top" alt="Hội An" />
+              <span class="badge-category">Miền Trung</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Hội An – Đà Nẵng 3N2Đ</h5>
+              <p class="card-text">Dạo bước phố cổ Hội An lung linh đèn lồng, thư giãn biển Mỹ Khê, ngắm cầu Vàng Bà Nà Hills.</p>
+              <div class="tour-meta d-flex gap-3 flex-wrap">
+                <span><i class="bi bi-clock me-1"></i>3 ngày 2 đêm</span>
+                <span><i class="bi bi-people me-1"></i>Tối đa 25 người</span>
+              </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <div class="price-tag">3.490.000 <small>₫/người</small></div>
+              <button class="btn btn-detail" onclick="openModal('Hội An – Đà Nẵng 3N2Đ','Phố cổ Hội An được UNESCO công nhận, biển Mỹ Khê trong xanh, cầu Vàng Bà Nà Hills độc đáo. Tour bao gồm vé máy bay khứ hồi, khách sạn 3 sao và hướng dẫn viên.','3.490.000₫','3 ngày 2 đêm','https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=600&q=80')">
+                Xem Chi Tiết
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 tour-card-wrap" data-category="mien-nam" data-name="Phú Quốc 4N3Đ">
+          <div class="card tour-card h-100">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1537956965359-7573183d1f57?w=600&q=80" class="card-img-top" alt="Phú Quốc" />
+              <span class="badge-category">Miền Nam</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Phú Quốc 4N3Đ</h5>
+              <p class="card-text">Hòn đảo ngọc với bãi biển hoang sơ, lặn ngắm san hô, trải nghiệm ẩm thực hải sản tươi sống.</p>
+              <div class="tour-meta d-flex gap-3 flex-wrap">
+                <span><i class="bi bi-clock me-1"></i>4 ngày 3 đêm</span>
+                <span><i class="bi bi-people me-1"></i>Tối đa 20 người</span>
+              </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <div class="price-tag">5.200.000 <small>₫/người</small></div>
+              <button class="btn btn-detail" onclick="openModal('Phú Quốc 4N3Đ','Hòn đảo ngọc Phú Quốc – thiên đường biển đảo phía Nam. Bao gồm: lặn ngắm san hô, tham quan nhà tù Phú Quốc, chợ đêm Dinh Cậu và tour câu mực đêm.','5.200.000₫','4 ngày 3 đêm','https://images.unsplash.com/photo-1537956965359-7573183d1f57?w=600&q=80')">
+                Xem Chi Tiết
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 tour-card-wrap" data-category="mien-bac" data-name="Sapa – Fansipan 3N2Đ">
+          <div class="card tour-card h-100">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551826152-d7a6a6394e21?w=600&q=80" class="card-img-top" alt="Sapa" />
+              <span class="badge-category">Miền Bắc</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Sapa – Fansipan 3N2Đ</h5>
+              <p class="card-text">Chinh phục đỉnh Fansipan nóc nhà Đông Dương, trekking ruộng bậc thang mùa lúa vàng huyền ảo.</p>
+              <div class="tour-meta d-flex gap-3 flex-wrap">
+                <span><i class="bi bi-clock me-1"></i>3 ngày 2 đêm</span>
+                <span><i class="bi bi-people me-1"></i>Tối đa 15 người</span>
+              </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <div class="price-tag">3.800.000 <small>₫/người</small></div>
+              <button class="btn btn-detail" onclick="openModal('Sapa – Fansipan 3N2Đ','Chinh phục đỉnh Fansipan 3.143m bằng cáp treo, khám phá bản Cát Cát, trekking Lao Chải – Tả Van, thưởng thức ẩm thực dân tộc H\'Mông.','3.800.000₫','3 ngày 2 đêm','https://images.unsplash.com/photo-1551826152-d7a6a6394e21?w=600&q=80')">
+                Xem Chi Tiết
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 tour-card-wrap" data-category="mien-trung" data-name="Huế – Đà Lạt 5N4Đ">
+          <div class="card tour-card h-100">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" class="card-img-top" alt="Huế" />
+              <span class="badge-category">Miền Trung</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Huế – Đà Lạt 5N4Đ</h5>
+              <p class="card-text">Kinh thành Huế cổ kính, lăng tẩm triều Nguyễn, rồi đến thành phố ngàn hoa Đà Lạt mộng mơ.</p>
+              <div class="tour-meta d-flex gap-3 flex-wrap">
+                <span><i class="bi bi-clock me-1"></i>5 ngày 4 đêm</span>
+                <span><i class="bi bi-people me-1"></i>Tối đa 30 người</span>
+              </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <div class="price-tag">6.500.000 <small>₫/người</small></div>
+              <button class="btn btn-detail" onclick="openModal('Huế – Đà Lạt 5N4Đ','Cố đô Huế với Đại Nội, lăng Khải Định, chùa Thiên Mụ. Đà Lạt với Hồ Xuân Hương, thung lũng Tình Yêu, vườn hoa thành phố. Bao gồm vé máy bay + khách sạn 4 sao.','6.500.000₫','5 ngày 4 đêm','https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80')">
+                Xem Chi Tiết
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 tour-card-wrap" data-category="quoc-te" data-name="Thái Lan – Thái Lan 5N4Đ">
+          <div class="card tour-card h-100">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" class="card-img-top" alt="Thái Lan" />
+              <span class="badge-category">Quốc Tế</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Bangkok – Pattaya 5N4Đ</h5>
+              <p class="card-text">Khám phá Thái Lan sôi động: chùa Vàng Wat Pho, mua sắm Chatuchak, biển Pattaya xanh ngắt.</p>
+              <div class="tour-meta d-flex gap-3 flex-wrap">
+                <span><i class="bi bi-clock me-1"></i>5 ngày 4 đêm</span>
+                <span><i class="bi bi-people me-1"></i>Tối đa 25 người</span>
+              </div>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center">
+              <div class="price-tag">8.900.000 <small>₫/người</small></div>
+              <button class="btn btn-detail" onclick="openModal('Bangkok – Pattaya 5N4Đ','Chùa Vàng Wat Pho, Cung điện Hoàng gia, chợ nổi Damnoen Saduak, Safari World Bangkok, cáp treo Pattaya. Bao gồm visa, vé máy bay, khách sạn 4 sao và HDV tiếng Việt.','8.900.000₫','5 ngày 4 đêm','https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80')">
+                Xem Chi Tiết
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No result message -->
+      <div id="noResult" class="text-center py-5 d-none">
+        <i class="bi bi-map fs-1 text-muted"></i>
+        <p class="text-muted mt-2">Không tìm thấy tour phù hợp. Hãy thử từ khóa khác!</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section-gap" id="contact">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5">
+          <span class="section-label">Liên Hệ</span>
+          <h2 class="section-title">Chúng tôi sẵn sàng<br/>lắng nghe bạn</h2>
+          <p class="section-body">Đội ngũ tư vấn sẽ phản hồi trong vòng 24 giờ. Để lại thông tin và chúng tôi sẽ gọi lại cho bạn!</p>
+          <div class="contact-info mt-4">
+            <div class="contact-info-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>1800 1234 (Miễn phí)</span>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>info@vietexplore.vn</span>
+            </div>
+            <div class="contact-info-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>123 Nguyễn Huệ, Quận 1, TP.HCM</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="contact-card">
+            <div id="formAlert" class="d-none"></div>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label">Họ và tên <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="fullName" placeholder="Nguyễn Văn A" />
+                <div class="invalid-feedback" id="errName"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Email <span class="text-danger">*</span></label>
+                <input type="email" class="form-control" id="email" placeholder="example@email.com" />
+                <div class="invalid-feedback" id="errEmail"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Số điện thoại <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control" id="phone" placeholder="0901 234 567" />
+                <div class="invalid-feedback" id="errPhone"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Tour quan tâm</label>
+                <select class="form-select" id="tourSelect">
+                  <option value="">-- Chọn tour --</option>
+                  <option>Hạ Long – Ninh Bình 4N3Đ</option>
+                  <option>Hội An – Đà Nẵng 3N2Đ</option>
+                  <option>Phú Quốc 4N3Đ</option>
+                  <option>Sapa – Fansipan 3N2Đ</option>
+                  <option>Huế – Đà Lạt 5N4Đ</option>
+                  <option>Bangkok – Pattaya 5N4Đ</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Nội dung <span class="text-danger">*</span></label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Tôi muốn hỏi về..."></textarea>
+                <div class="invalid-feedback" id="errMessage"></div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-submit w-100" onclick="submitForm()">
+                  <i class="bi bi-send me-2"></i>Gửi Yêu Cầu Tư Vấn
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand"><i class="bi bi-compass me-2"></i>VietExplore</div>
+          <p class="footer-tagline">Mang đến những hành trình ý nghĩa,<br/>kết nối bạn với vẻ đẹp Việt Nam.</p>
+          <div class="social-links mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-tiktok"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="footer-heading">Điểm Đến</h6>
+          <ul class="footer-links">
+            <li><a href="#">Miền Bắc</a></li>
+            <li><a href="#">Miền Trung</a></li>
+            <li><a href="#">Miền Nam</a></li>
+            <li><a href="#">Quốc Tế</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="footer-heading">Dịch Vụ</h6>
+          <ul class="footer-links">
+            <li><a href="#">Tour Trọn Gói</a></li>
+            <li><a href="#">Tour Tự Túc</a></li>
+            <li><a href="#">Đặt Khách Sạn</a></li>
+            <li><a href="#">Thuê Xe</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="footer-heading">Liên Hệ</h6>
+          <ul class="footer-links">
+            <li><i class="bi bi-telephone me-2"></i>1800 1234</li>
+            <li><i class="bi bi-envelope me-2"></i>info@vietexplore.vn</li>
+            <li><i class="bi bi-geo-alt me-2"></i>123 Nguyễn Huệ, Q.1, TP.HCM</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="d-flex flex-wrap justify-content-between align-items-center">
+        <p class="footer-copy mb-0">© 2024 VietExplore. Tất cả quyền được bảo lưu.</p>
+        <p class="footer-copy mb-0">Nhóm: TV 1 Nguyễn Minh Lương · TV 2 Nguyễn Công Khanh · TV 3 Trần Văn Thể</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL Chi tiết tour -->
+  <div class="modal fade" id="tourModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content tour-modal-content">
+        <div class="modal-header border-0">
+          <h5 class="modal-title fw-bold" id="modalTitle"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-0">
+          <img id="modalImg" src="" alt="" class="w-100 modal-hero-img" />
+          <div class="p-4">
+            <div class="d-flex gap-4 mb-3">
+              <span><i class="bi bi-clock me-1"></i><strong id="modalDuration"></strong></span>
+              <span><i class="bi bi-tag me-1"></i><strong id="modalPrice" class="text-primary"></strong></span>
+            </div>
+            <p id="modalDesc"></p>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-submit flex-grow-1" data-bs-dismiss="modal" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                <i class="bi bi-calendar-check me-2"></i>Đặt Tour Ngay
+              </button>
+              <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Đóng</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" class="btn-back-top" title="Về đầu trang" onclick="scrollToTop()">
+    <i class="bi bi-arrow-up-short"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
