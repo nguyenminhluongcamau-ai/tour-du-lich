@@ -74,8 +74,8 @@ tour-du-lich/
 
 ## Link Sản Phẩm
 
-- **GitHub Repository:** `https://github.com/[username]/tour-du-lich`
-- **GitHub Pages:** `https://[username].github.io/tour-du-lich`
+- **GitHub Repository:** `https://github.com/nguyenminhluongcamau-ai/tour-du-lich`
+- **GitHub Pages:** `https://nguyenminhluongcamau-ai.github.io/tour-du-lich/`
 
 ---
 
